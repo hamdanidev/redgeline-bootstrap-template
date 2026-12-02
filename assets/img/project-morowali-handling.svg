@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="p4-title p4-desc">
+  <title id="p4-title">Bulk material handling conveyors at an industrial plant</title>
+  <desc id="p4-desc">Illustration of elevated conveyor galleries and a transfer tower above a mineral stockpile, with plant structures and hazy tropical hills behind.</desc>
+  <defs>
+    <linearGradient id="p4-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2a2e"/>
+      <stop offset=".55" stop-color="#53645e"/>
+      <stop offset="1" stop-color="#b3783e"/>
+    </linearGradient>
+    <linearGradient id="p4-ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#403f34"/>
+      <stop offset="1" stop-color="#1b1f1a"/>
+    </linearGradient>
+    <linearGradient id="p4-pile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6e6550"/>
+      <stop offset="1" stop-color="#3c3b30"/>
+    </linearGradient>
+    <linearGradient id="p4-haze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9a678" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#c9a678" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="p4-blur"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#p4-sky)"/>
+  <rect y="510" width="1200" height="260" fill="url(#p4-haze)" filter="url(#p4-blur)"/>
+  <path d="M0 512c120-32 198-6 303-23 111-18 169-50 280-38 113 11 154 44 270 31 122-14 211-49 347-28v207H0Z" fill="#2e403c" opacity=".65"/>
+
+  <g fill="#334a4b" opacity=".7">
+    <rect x="892" y="398" width="58" height="165"/>
+    <rect x="1004" y="362" width="44" height="201"/>
+    <rect x="1084" y="424" width="70" height="139"/>
+    <rect x="870" y="380" width="300" height="18"/>
+    <path d="M1160 340h12v95h-12z"/>
+    <path d="M1070 424h108v8h-108z" fill="#4e625f"/>
+  </g>
+
+  <g fill="#4c5a55">
+    <path d="M108 690h96v-38h-96zM576 694h88v-44h-88z"/>
+    <path d="M126 652v-88h15v88zM172 652v-108h14v108z"/>
+  </g>
+
+  <g>
+    <path d="M64 454 944 294l16 55L80 509Z" fill="#66746e" opacity=".9"/>
+    <path d="M64 454 944 294l16 9L80 463Z" fill="#92a19a" opacity=".65"/>
+    <path d="M64 509 896 349l12 21L76 530Z" fill="#394946"/>
+    <g fill="#2c3d3d">
+      <rect x="96" y="503" width="14" height="181"/>
+      <rect x="266" y="474" width="14" height="210"/>
+      <rect x="436" y="446" width="14" height="238"/>
+      <rect x="606" y="417" width="14" height="267"/>
+      <rect x="776" y="389" width="14" height="295"/>
+    </g>
+    <g stroke="#f2a900" stroke-width="3" opacity=".8">
+      <path d="M96 549h14M266 525h14M436 496h14M606 466h14M776 439h14"/>
+    </g>
+    <path d="M742 296h74v264h-74Z" fill="#53655f"/>
+    <path d="M732 296h94v22h-94Z" fill="#74857e"/>
+    <path d="M752 318h54v222h-54Z" fill="#394b48"/>
+    <g fill="#f2a900" opacity=".8">
+      <rect x="758" y="338" width="41" height="5"/>
+      <rect x="758" y="352" width="24" height="5"/>
+    </g>
+    <path d="M768 540h22v14h-22z" fill="#f2a900"/>
+    <path d="M944 294v78" stroke="#5e6e68" stroke-width="6"/>
+    <path d="M930 372h28v18h-28z" fill="#5e6e68"/>
+  </g>
+
+  <path d="M0 661h1200v239H0Z" fill="url(#p4-ground)"/>
+  <path d="M0 704c129-30 246-37 373-24 163 17 240 48 401 24 143-21 247-39 426-7v203H0Z" fill="url(#p4-pile)"/>
+  <path d="M0 704c129-30 246-37 373-24 163 17 240 48 401 24 143-21 247-39 426-7" fill="none" stroke="#8d8068" stroke-width="3" opacity=".6"/>
+  <g fill="#8a806a" opacity=".5">
+    <path d="m196 758 8 7-8 7-8-7zM347 739l7 6-7 7-7-7zM690 748l9 7-9 8-9-8zM823 720l8 6-8 8-8-8zM1040 712l7 6-7 7-7-7z"/>
+    <path d="m258 804 6 5-6 6-6-6zM530 812l8 7-8 7-8-7zM916 788l7 6-7 6-7-6z"/>
+  </g>
+
+  <g fill="#e3a01b">
+    <rect x="1112" y="654" width="10" height="54"/>
+    <circle cx="1117" cy="651" r="9"/>
+    <rect x="866" y="644" width="8" height="47"/>
+    <circle cx="870" cy="641" r="7"/>
+  </g>
+
+  <g>
+    <path d="M344 560h42v83h-42z" fill="#33443f"/>
+    <path d="M332 555h66v12h-66z" fill="#566963"/>
+    <circle cx="365" cy="533" r="16" fill="#b9855e"/>
+    <path d="M348 530c2-13 8-20 19-20 11 0 17 8 17 20-12-4-24-4-36 0Z" fill="#f2a900"/>
+    <path d="M342 570c6-16 18-24 32-24 15 0 25 9 31 25l4 73h-71Z" fill="#233631"/>
+    <path d="M350 590h26v53h-26z" fill="#314742"/>
+  </g>
+  <path d="M0 868h1200" stroke="#b48b54" stroke-width="2" opacity=".25"/>
+</svg>

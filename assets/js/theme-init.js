@@ -1,0 +1,1 @@
+(function(){"use strict";var a=["safety","blueprint","oxide"],o={safety:"#0b141a",blueprint:"#071a26",oxide:"#171310"},e="safety";try{var t=window.localStorage.getItem("ridgeline-palette");t&&a.indexOf(t)!==-1&&(e=t)}catch{}document.documentElement.setAttribute("data-theme",e);var r=document.querySelector('meta[name="theme-color"]');r&&r.setAttribute("content",o[e])})();

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="p1-title p1-desc">
+  <title id="p1-title">Sumatra Fulfilment Hub warehouse at dusk</title>
+  <desc id="p1-desc">Illustration of a long distribution warehouse with loading docks, trailer trucks and a tall lighting mast at dusk.</desc>
+  <defs>
+    <linearGradient id="p1-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16252c"/>
+      <stop offset=".55" stop-color="#45575a"/>
+      <stop offset=".8" stop-color="#c4823b"/>
+      <stop offset="1" stop-color="#e5a84e"/>
+    </linearGradient>
+    <linearGradient id="p1-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8d5cb"/>
+      <stop offset="1" stop-color="#9e9e96"/>
+    </linearGradient>
+    <linearGradient id="p1-ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b4d47"/>
+      <stop offset="1" stop-color="#202521"/>
+    </linearGradient>
+    <linearGradient id="p1-sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd07a" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#f2a900" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="p1-blur"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#p1-sky)"/>
+  <ellipse cx="950" cy="580" rx="340" ry="120" fill="url(#p1-sun)" filter="url(#p1-blur)"/>
+  <g fill="#2f4042" opacity=".7">
+    <path d="M0 572h102v-43h47v43h66V482h43v90h72v-33h53v33h60V512h42v60h82v-41h48v41h77V468h38v104h59v-29h46v29h74v-44h41v44h60v-33h82v144H0Z"/>
+  </g>
+
+  <g>
+    <path d="M238 515h694v226H238Z" fill="url(#p1-wall)"/>
+    <path d="m220 515 31-86h668l31 86Z" fill="#b9b9b1"/>
+    <path d="m220 515 31-86h668l31 86" fill="none" stroke="#7f8681" stroke-width="3"/>
+    <path d="M251 429h668" stroke="#8a918b" stroke-width="5"/>
+    <g stroke="#a4a49b" stroke-width="2">
+      <path d="M285 515v226M361 515v226M437 515v226M513 515v226M589 515v226M665 515v226M741 515v226M817 515v226M893 515v226"/>
+    </g>
+    <g fill="#333c3c">
+      <rect x="276" y="596" width="70" height="96"/>
+      <rect x="426" y="596" width="70" height="96"/>
+      <rect x="576" y="596" width="70" height="96"/>
+      <rect x="726" y="596" width="70" height="96"/>
+      <rect x="876" y="596" width="70" height="96"/>
+    </g>
+    <g fill="#161d1e">
+      <rect x="276" y="596" width="70" height="18"/>
+      <rect x="426" y="596" width="70" height="18"/>
+      <rect x="576" y="596" width="70" height="18"/>
+      <rect x="726" y="596" width="70" height="18"/>
+      <rect x="876" y="596" width="70" height="18"/>
+    </g>
+    <g fill="#f2a900">
+      <rect x="276" y="620" width="70" height="4"/>
+      <rect x="426" y="620" width="70" height="4"/>
+      <rect x="576" y="620" width="70" height="4"/>
+      <rect x="726" y="620" width="70" height="4"/>
+      <rect x="876" y="620" width="70" height="4"/>
+    </g>
+    <rect x="238" y="527" width="694" height="12" fill="#e9e5dc"/>
+    <text x="704" y="492" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#525b57">SUMATRA HUB</text>
+  </g>
+
+  <g fill="#e2dfd6">
+    <path d="M88 640h286v76H88Z"/>
+    <path d="M374 651h92v58h-92Z" fill="#b9c0bd"/>
+    <path d="M102 650h150v38H102Z" fill="#354348"/>
+    <rect x="112" y="716" width="42" height="42" rx="20" fill="#1d2324"/>
+    <rect x="272" y="716" width="42" height="42" rx="20" fill="#1d2324"/>
+    <rect x="392" y="709" width="36" height="36" rx="17" fill="#1d2324"/>
+  </g>
+  <g fill="#f6c15a">
+    <rect x="86" y="676" width="10" height="15"/>
+    <rect x="372" y="672" width="8" height="14"/>
+  </g>
+
+  <g>
+    <path d="M958 386h9v330h-9z" fill="#495a5c"/>
+    <path d="M948 386h29v17h-29z" fill="#5e7172"/>
+    <g fill="#f2a900">
+      <rect x="936" y="384" width="54" height="4"/>
+      <rect x="940" y="379" width="46" height="3" opacity=".8"/>
+    </g>
+    <path d="M963 403 888 714h-31l92-311ZM963 403l75 311h31l-92-311Z" fill="#ffd079" opacity=".08"/>
+  </g>
+
+  <path d="M0 741h1200v159H0Z" fill="url(#p1-ground)"/>
+  <path d="M0 741h1200" stroke="#d1a35f" stroke-width="2" opacity=".55"/>
+  <g stroke="#8e8b7e" stroke-width="4" opacity=".45">
+    <path d="M0 816h1200M0 862h1200"/>
+    <path d="M105 741v159M270 741v159M435 741v159M600 741v159M765 741v159M930 741v159M1095 741v159"/>
+  </g>
+</svg>
